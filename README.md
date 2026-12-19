@@ -225,7 +225,9 @@ https://github.com/NOUAMAN-biba/Waste_detection
 ## Author
 
 YASSER EL FALLAH
+
 ISMAIL FADYL
+
 ABDELGHANI KEMMISSA
 
 Master's Student in Artificial Intelligence
