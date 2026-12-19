@@ -9,9 +9,6 @@ __pycache__/
 # Depot original du modele IA
 ai/models/Waste_detection/
 
-# Poids IA (en attendant de verifier la licence)
-ai/models/best.pt
-
 # Fichiers temporaires
 runs/
 *.log

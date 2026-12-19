@@ -122,16 +122,11 @@ EcoSort_AI/
 ├── ai/
 │   └── models/
 │       └── best.pt
-├── actuators/
-├── sensors/
-├── interface/
-├── control/
 ├── tests/
 │   ├── test_ds3115.py
 │   ├── test_sg90.py
 │   ├── test_ultrason.py
 │   ├── test_lcd.py
-│   ├── test_camera.py
 │   ├── test_roi.py
 │   ├── test_interrupteur.py
 │   └── test_complet.py
@@ -141,9 +136,6 @@ EcoSort_AI/
 └── README.md
 ```
 
-The project is currently organized around individual hardware
-tests and an integrated system test. Modular implementation
-is planned for the next development stage.
 
 ## Installation
 
@@ -175,13 +167,6 @@ Original model repository:
 
 https://github.com/NOUAMAN-biba/Waste_detection
 
-Obtain the pretrained best.pt file from the original
-repository and place it in:
-
-ai/models/best.pt
-
-The model weights are not included in this repository.
-Refer to the original repository for licensing conditions.
 
 ### 5. Enable I2C
 
@@ -239,7 +224,9 @@ https://github.com/NOUAMAN-biba/Waste_detection
 
 ## Author
 
-Yasser El-Fellah
+YASSER EL FALLAH
+ISMAIL FADYL
+ABDELGHANI KEMMISSA
 
 Master's Student in Artificial Intelligence
 
