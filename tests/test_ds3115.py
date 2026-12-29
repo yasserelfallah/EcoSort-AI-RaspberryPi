@@ -4,7 +4,7 @@ from time import sleep
 tapis = Servo(12, initial_value=0)
 
 try:
-    tapis.value = -0.3
+    tapis.value = -0.6
     print("Tapis roulant en marche")
 
     while True:

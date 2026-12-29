@@ -10,3 +10,4 @@ gpiozero
 lgpio
 smbus2
 numpy
+openpyxl

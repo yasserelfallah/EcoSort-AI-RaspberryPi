@@ -1,21 +1,26 @@
-# Environnement virtuel
-.venv/
-venv/
-
-# Cache Python
+# Python cache
 __pycache__/
 *.pyc
 
-# Depot original du modele IA
-ai/models/Waste_detection/
+# Virtual environments
+.venv/
+venv/
 
-# Fichiers temporaires
+# Automatically generated data
+/data/
+
+# YOLO outputs
 runs/
-*.log
-
-# Configuration privee
-.env
 
 # IDE
 .vscode/
 .idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Private configuration
+.env
+.lgd-nfy*
+/ai/models/Waste_detection/
